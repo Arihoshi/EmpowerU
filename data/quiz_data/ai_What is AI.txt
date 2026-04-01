@@ -1,0 +1,5 @@
+What does AI development involve?/Theory and creation of computer systems/Developing only software applications/Programming human tasks without AI/Improving hardware systems/a
+How do modern AI systems learn patterns?/Using machine learning algorithms/By trial and error/By direct user input/By human supervision/b
+How can data poisoning affect AI systems?/It alters training data/It strengthens AI predictions/It creates more data/It improves decision-making/c
+What can generative AI be used for?/Creating fake videos and audio clips/Detecting false information/Analyzing user privacy/Improving communication tools/a
+What should individuals ask before using AI?/Does it have a good reputation?/Can I upload any type of data?/Does it work without the internet?/Does it have a built-in firewall/d

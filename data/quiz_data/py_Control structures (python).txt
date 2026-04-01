@@ -1,0 +1,5 @@
+What do control structures dictate in programming?/The flow and behaviour of a program/Only the order of functions/How data is stored in memory/How errors are handled/a
+What is the sequence control structure?/Executes instructions in order/Allows for decision-making/Repeats instructions until conditions are met/Changes paths based on conditions/b
+Which control structure allows for decision-making?/Selection control structure/Iteration control structure/Function control structure/Sequence control structure/a
+What does the iteration control structure do?/Repeats instructions multiple times/Executes instructions in order/Chooses between paths/Calls functions based on conditions/d
+Why are control structures important in programming?/They build logic and flow/They reduce the need for functions/They limit code readability/They simplify data types/c

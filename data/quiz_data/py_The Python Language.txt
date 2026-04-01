@@ -1,0 +1,5 @@
+What is Python used for?/Web development and mathematics/System administration only/Data visualization/Hardware programming/a
+Who created Python?/Guido van Rossum/James Gosling/Dennis Ritchie/Brendan Eich/b
+What allows Python to execute code quickly?/Interpreter system/Compiled programming/Static typing/Just-in-time compilation/a
+Which version of Python is the most recent major release?/Python 3/Python 2/Python 1/Python 3.9/c
+How does Python define scope?/Using indentation and whitespace/Using parentheses/Using semicolons/Using square brackets/d

@@ -1,0 +1,5 @@
+What is the main function of a firewall?/To filter and examine data/To isolate malware only/Protect individual files/Improve internet speed/a
+What does antivirus software do?/Identifies and eliminates malware/Blocks all network traffic/Only scans for new software/Improves hardware performance/b
+How do firewalls and antivirus differ?/Firewalls block external threats/Antivirus works on networks/Both are only hardware/Antivirus blocks external threats/c
+What is a limitation of antivirus?/May lag in detecting threats/Cannot scan old files/Works only on Windows/Requires constant internet/d
+What is the primary goal of both?/To protect computer systems/Monitor user behavior/Improve internet speed/Store data securely/a

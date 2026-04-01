@@ -1,0 +1,5 @@
+What is the primary purpose of information security?/To protect sensitive information/To develop new technologies/To increase social media usage/To monitor employee activities/a
+Which of the following is NOT a principle of InfoSec?/Confidentiality/Integrity/Accessibility/Reliability/c
+What does confidentiality in InfoSec aim to protect?/Unauthorized disclosure of information/System uptime and performance/Data integrity/User awareness/b
+What can be a consequence of security incidents?/Improved employee productivity/Cost reduction in IT/Theft of private information/Data encryption failure/c
+What is a key focus of active attacks?/Monitoring without altering data/Intercepting and modifying communications/Encrypting sensitive data/Training users on security threats/b

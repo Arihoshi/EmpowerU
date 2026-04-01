@@ -1,0 +1,5 @@
+What do Python data types classify?/They categorize data items/They are programming paradigms/They determine syntax rules/They limit data storage/b
+Which type of value does the float class represent?/Real numbers with decimal points/Whole numbers without fractions/Complex numbers with imaginary parts/String values/a
+How can a tuple be created in Python?/By placing values separated by commas/In a set of square brackets/Using the dict() function/Using the type() function/a
+What does a Boolean data type represent?/True or False values/Numeric values only/Ordered collections/Mutable sequences/d
+How can you access items in a dictionary?/By referring to their key name/By their index position/Using their value/Using the str class/b

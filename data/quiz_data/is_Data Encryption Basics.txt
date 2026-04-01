@@ -1,0 +1,5 @@
+What is encryption in cybersecurity?/Conversion of readable data/Only storing passwords/Sharing info without protection/Creating backup files/a
+What does symmetric encryption use?/Different keys for encoding/Hash functions for data/The same key for both/Multiple algorithms for security/c
+Which encryption algorithm is outdated?/AES encryption/RSA encryption/DES encryption/Twofish encryption/c
+What does end-to-end encryption ensure?/Only sender and recipient read/Service providers access data/Encrypted data never stored/Decryption always possible/a
+What is a benefit of encryption?/It increases cost of operations/Helps protect intellectual property/It complicates user access/Reduces data transfer speed/b

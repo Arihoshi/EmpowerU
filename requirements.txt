@@ -1,0 +1,2 @@
+EmpowerU requires the pillow (PIL) python library for resizing images. Please type pip install pillow
+into your terminal to install the library

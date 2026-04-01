@@ -1,0 +1,5 @@
+What are the three common types of machine learning?/Supervised-unsupervised-reinforcement /Only supervised and unsupervised learning/Deep learning-reinforcement-supervised/Unsupervised-semi-supervised-supervised/a
+What does supervised learning require?/Labeled data with input and output/Only input data/Trial-and-error feedback/Random input data/b
+What is the goal of unsupervised learning?/To find structure in unlabeled data/To predict outcomes with labeled data/To create detailed reports/To enhance user interfaces/a
+How does reinforcement learning provide feedback?/Through rewards and punishments/By labeled data input/By clustering similar data/Through user feedback only/c
+What distinguishes supervised from unsupervised?/Supervised uses labeled data/Unsupervised works with text data/Only unsupervised can predict/No distinction between two/d
